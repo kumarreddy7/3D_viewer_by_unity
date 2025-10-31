@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\assets\\interviewproject\\scripts\\cameraorbitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|solutionrelative:assets\\interviewproject\\scripts\\cameraorbitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\assets\\interviewproject\\scripts\\minimapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|solutionrelative:assets\\interviewproject\\scripts\\minimapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|d:\\unity projects__learnings\\intermediate\\morser-demo-task\\assets\\interviewproject\\scripts\\scenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|solutionrelative:assets\\interviewproject\\scripts\\scenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\assets\\interviewproject\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|solutionrelative:assets\\interviewproject\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\assets\\interviewproject\\scripts\\pivotrotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|solutionrelative:assets\\interviewproject\\scripts\\pivotrotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\assets\\interviewproject\\scripts\\anglevisualizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|solutionrelative:assets\\interviewproject\\scripts\\anglevisualizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\assets\\interviewproject\\scripts\\dragmarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D24583F-9767-4837-7218-217A56CFACD4}|Assembly-CSharp.csproj|solutionrelative:assets\\interviewproject\\scripts\\dragmarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CameraOrbitController.cs",
+              "DocumentMoniker": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\CameraOrbitController.cs",
+              "RelativeDocumentMoniker": "Assets\\InterviewProject\\Scripts\\CameraOrbitController.cs",
+              "ToolTip": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\CameraOrbitController.cs",
+              "RelativeToolTip": "Assets\\InterviewProject\\Scripts\\CameraOrbitController.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAADwv7MAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:19:08.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\InterviewProject\\Scripts\\UIManager.cs",
+              "ToolTip": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\UIManager.cs",
+              "RelativeToolTip": "Assets\\InterviewProject\\Scripts\\UIManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T01:58:04.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SceneController.cs",
+              "DocumentMoniker": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\SceneController.cs",
+              "RelativeDocumentMoniker": "Assets\\InterviewProject\\Scripts\\SceneController.cs",
+              "ToolTip": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\SceneController.cs",
+              "RelativeToolTip": "Assets\\InterviewProject\\Scripts\\SceneController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:10:36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MiniMapController.cs",
+              "DocumentMoniker": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\MiniMapController.cs",
+              "RelativeDocumentMoniker": "Assets\\InterviewProject\\Scripts\\MiniMapController.cs",
+              "ToolTip": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\MiniMapController.cs",
+              "RelativeToolTip": "Assets\\InterviewProject\\Scripts\\MiniMapController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAwIYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:10:04.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PivotRotator.cs",
+              "DocumentMoniker": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\PivotRotator.cs",
+              "RelativeDocumentMoniker": "Assets\\InterviewProject\\Scripts\\PivotRotator.cs",
+              "ToolTip": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\PivotRotator.cs",
+              "RelativeToolTip": "Assets\\InterviewProject\\Scripts\\PivotRotator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:09:40.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DragMarker.cs",
+              "DocumentMoniker": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\DragMarker.cs",
+              "RelativeDocumentMoniker": "Assets\\InterviewProject\\Scripts\\DragMarker.cs",
+              "ToolTip": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\DragMarker.cs",
+              "RelativeToolTip": "Assets\\InterviewProject\\Scripts\\DragMarker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:09:12.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AngleVisualizer.cs",
+              "DocumentMoniker": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\AngleVisualizer.cs",
+              "RelativeDocumentMoniker": "Assets\\InterviewProject\\Scripts\\AngleVisualizer.cs",
+              "ToolTip": "D:\\Unity Projects__Learnings\\Intermediate\\Morser-Demo-Task\\Assets\\InterviewProject\\Scripts\\AngleVisualizer.cs",
+              "RelativeToolTip": "Assets\\InterviewProject\\Scripts\\AngleVisualizer.cs",
+              "ViewState": "AgIAAPsAAAAAAAAAAAAvwBEBAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:08:04.072Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
